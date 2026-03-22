@@ -1,0 +1,41 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: #f0f0f0;
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.kPmIT08qlitls56BA4TytAHaCt?pid=Api&P=0&h=180);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.cont-page{
+    width: 400px;
+    background-color: #4be3e3;
+    justify-content: center;
+    text-align: center;
+    border-radius: 8px;
+    border: 4px dotted rgb(17, 185, 197);
+    margin: 100px;
+}
+
+h1{
+    color: white;
+    text-decoration: underline;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input{
+    
+    padding: 12px 24px;
+    margin-bottom: 12px;
+}
+
+button{
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
